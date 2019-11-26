@@ -10,10 +10,10 @@
 - [x] RxJS & Redux observerable setup
 - [x] CI setup
 - [x] RestAPI request setup with Superagent 
-- [ ] Notebooks / Notebook dux & route setting  
-- [ ] Basic UI setup for both Main & Notebook page 
+- [x] Notebooks / Notebook dux & route setting  
+- [x] Basic UI setup for both Main & Notebook page 
 	- Notebook CRUD will be handled in Phase 2
-- [ ] Editor component setup in Notebook component with Monaco editor
+- [x] Editor component setup in Notebook component with Monaco editor(if it's possible, let's try) or Ace editor
 - Result rendering 
 	- [ ] Plain text
 	- [ ] Table (Table & Charts)
