@@ -14,12 +14,12 @@
 - [x] Basic UI setup for both Main & Notebook page 
 	- Notebook CRUD will be handled in Phase 2
 - [x] Editor component setup in Notebook component with Monaco editor(if it's possible, let's try) or Ace editor
-- Result rendering 
+- Result rendering \w PlotlyJS? 
 	- [ ] Plain text
 	- [ ] Table (Table & Charts)
 	- [ ] HTML / Angular result <- will be handled in Phase 2 
 
-Once all TODO items are done, we will share this repo in Zeppelin community to get feedback from outside
+Once all TODO items are done, we will share this repo in Zeppelin community to get feedback from outside.
 
 ## Phase 2. Notebook core feature implementation
 > More details will be added 
