@@ -40,7 +40,7 @@ Once all TODO items are done, we will share this repo in Zeppelin community to g
 - [ ] Look and feel 
 - ...
 
-## Phase 3. Other components
+## Phase 4. Other components
 - [ ] Main navbar 
 - [ ] Interpreter setting
 - [ ] Job management 
